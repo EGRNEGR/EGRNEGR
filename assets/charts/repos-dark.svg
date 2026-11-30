@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 320" width="410" height="320" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title id="t">Коммиты по проектам</title>
-<desc id="d">FactRAG-NLI: 180; GaugeVisionAI: 58; IT_Defender: 9; claude-remote-ops: 3; KD-pfur/MedIAA: 2; MEDIA-SCI: 2; backend-basics: 1; MEDIA: 1</desc>
+<desc id="d">GaugeVisionAI: 220; FactRAG-NLI: 180; IT_Defender: 9; claude-remote-ops: 3; KD-pfur/MedIAA: 2; MEDIA-SCI: 2; backend-basics: 1; MEDIA: 1</desc>
 <text x="0" y="22" font-size="17" font-weight="600" fill="#f0f6fc">Коммиты по проектам</text>
 <text x="0" y="44" font-size="13" fill="#9198a1">за последние 12 месяцев</text>
 <line x1="140.2" x2="140.2" y1="68" y2="312" stroke="#3d444d" stroke-width="1"/>
-<text x="130.2" y="92.0" font-size="13" text-anchor="end" fill="#f0f6fc">FactRAG-NLI</text>
-<path d="M140.2,79.0 H377.1 Q381.1,79.0 381.1,83.0 V91.0 Q381.1,95.0 377.1,95.0 H140.2 Z" fill="#e85a0c"><title>FactRAG-NLI: 180</title></path>
-<text x="387.1" y="92.0" font-size="12" font-weight="600" fill="#f0f6fc">180</text>
-<text x="130.2" y="122.0" font-size="13" text-anchor="end" fill="#f0f6fc">GaugeVisionAI</text>
-<path d="M140.2,109.0 H213.8 Q217.8,109.0 217.8,113.0 V121.0 Q217.8,125.0 213.8,125.0 H140.2 Z" fill="#f2338f"><title>GaugeVisionAI: 58</title></path>
-<text x="223.8" y="122.0" font-size="12" font-weight="600" fill="#f0f6fc">58</text>
+<text x="130.2" y="92.0" font-size="13" text-anchor="end" fill="#f0f6fc">GaugeVisionAI</text>
+<path d="M140.2,79.0 H377.1 Q381.1,79.0 381.1,83.0 V91.0 Q381.1,95.0 377.1,95.0 H140.2 Z" fill="#e85a0c"><title>GaugeVisionAI: 220</title></path>
+<text x="387.1" y="92.0" font-size="12" font-weight="600" fill="#f0f6fc">220</text>
+<text x="130.2" y="122.0" font-size="13" text-anchor="end" fill="#f0f6fc">FactRAG-NLI</text>
+<path d="M140.2,109.0 H333.3 Q337.3,109.0 337.3,113.0 V121.0 Q337.3,125.0 333.3,125.0 H140.2 Z" fill="#f2338f"><title>FactRAG-NLI: 180</title></path>
+<text x="343.3" y="122.0" font-size="12" font-weight="600" fill="#f0f6fc">180</text>
 <text x="130.2" y="152.0" font-size="13" text-anchor="end" fill="#f0f6fc">IT_Defender</text>
-<path d="M140.2,139.0 H148.2 Q152.2,139.0 152.2,143.0 V151.0 Q152.2,155.0 148.2,155.0 H140.2 Z" fill="#f2338f"><title>IT_Defender: 9</title></path>
-<text x="158.2" y="152.0" font-size="12" font-weight="600" fill="#f0f6fc">9</text>
+<path d="M140.2,139.0 H146.0 Q150.0,139.0 150.0,143.0 V151.0 Q150.0,155.0 146.0,155.0 H140.2 Z" fill="#f2338f"><title>IT_Defender: 9</title></path>
+<text x="156.0" y="152.0" font-size="12" font-weight="600" fill="#f0f6fc">9</text>
 <text x="130.2" y="182.0" font-size="13" text-anchor="end" fill="#f0f6fc">claude-remote-ops</text>
-<path d="M140.2,169.0 H140.2 Q144.2,169.0 144.2,173.0 V181.0 Q144.2,185.0 140.2,185.0 H140.2 Z" fill="#f2338f"><title>claude-remote-ops: 3</title></path>
-<text x="150.2" y="182.0" font-size="12" font-weight="600" fill="#f0f6fc">3</text>
+<path d="M140.2,169.0 H140.2 Q143.5,169.0 143.5,172.3 V181.7 Q143.5,185.0 140.2,185.0 H140.2 Z" fill="#f2338f"><title>claude-remote-ops: 3</title></path>
+<text x="149.5" y="182.0" font-size="12" font-weight="600" fill="#f0f6fc">3</text>
 <text x="130.2" y="212.0" font-size="13" text-anchor="end" fill="#f0f6fc">KD-pfur/MedIAA</text>
-<path d="M140.2,199.0 H140.2 Q142.9,199.0 142.9,201.7 V212.3 Q142.9,215.0 140.2,215.0 H140.2 Z" fill="#f2338f"><title>KD-pfur/MedIAA: 2</title></path>
-<text x="148.9" y="212.0" font-size="12" font-weight="600" fill="#f0f6fc">2</text>
+<path d="M140.2,199.0 H140.2 Q142.4,199.0 142.4,201.2 V212.8 Q142.4,215.0 140.2,215.0 H140.2 Z" fill="#f2338f"><title>KD-pfur/MedIAA: 2</title></path>
+<text x="148.4" y="212.0" font-size="12" font-weight="600" fill="#f0f6fc">2</text>
 <text x="130.2" y="242.0" font-size="13" text-anchor="end" fill="#f0f6fc">MEDIA-SCI</text>
-<path d="M140.2,229.0 H140.2 Q142.9,229.0 142.9,231.7 V242.3 Q142.9,245.0 140.2,245.0 H140.2 Z" fill="#f2338f"><title>MEDIA-SCI: 2</title></path>
-<text x="148.9" y="242.0" font-size="12" font-weight="600" fill="#f0f6fc">2</text>
+<path d="M140.2,229.0 H140.2 Q142.4,229.0 142.4,231.2 V242.8 Q142.4,245.0 140.2,245.0 H140.2 Z" fill="#f2338f"><title>MEDIA-SCI: 2</title></path>
+<text x="148.4" y="242.0" font-size="12" font-weight="600" fill="#f0f6fc">2</text>
 <text x="130.2" y="272.0" font-size="13" text-anchor="end" fill="#f0f6fc">backend-basics</text>
 <path d="M140.2,259.0 H140.2 Q142.2,259.0 142.2,261.0 V273.0 Q142.2,275.0 140.2,275.0 H140.2 Z" fill="#f2338f"><title>backend-basics: 1</title></path>
 <text x="148.2" y="272.0" font-size="12" font-weight="600" fill="#f0f6fc">1</text>
