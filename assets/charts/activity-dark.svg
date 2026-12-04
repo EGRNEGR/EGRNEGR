@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title id="t">Активность на GitHub по месяцам, январь 2026 - декабрь 2026</title>
-<desc id="d">январь 2026: 0; февраль 2026: 0; март 2026: 14; апрель 2026: 1; май 2026: 0; июнь 2026: 0; июль 2026: 0; август 2026: 0; сентябрь 2026: 22; октябрь 2026: 117; ноябрь 2026: 296; декабрь 2026: 0</desc>
+<desc id="d">январь 2026: 0; февраль 2026: 0; март 2026: 14; апрель 2026: 1; май 2026: 0; июнь 2026: 0; июль 2026: 0; август 2026: 0; сентябрь 2026: 22; октябрь 2026: 117; ноябрь 2026: 296; декабрь 2026: 8</desc>
 <text x="0" y="22" font-size="17" font-weight="600" fill="#f0f6fc">Активность по месяцам</text>
-<text x="0" y="44" font-size="13" fill="#9198a1">451 вклад (коммиты, PR, новые репозитории) за 36 активных дней</text>
+<text x="0" y="44" font-size="13" fill="#9198a1">459 вкладов (коммиты, PR, новые репозитории) за 38 активных дней</text>
 <line x1="36" x2="832" y1="262.0" y2="262.0" stroke="#3d444d" stroke-width="1"/>
 <text x="28" y="266.0" font-size="11" text-anchor="end" fill="#9198a1">0</text>
 <line x1="36" x2="832" y1="200.0" y2="200.0" stroke="#3d444d" stroke-width="1"/>
@@ -33,4 +33,6 @@
 <path d="M720.5,262.0 V82.5 Q720.5,78.5 724.5,78.5 H740.5 Q744.5,78.5 744.5,82.5 V262.0 Z" fill="#e85a0c"><title>ноябрь 2026: 296</title></path>
 <text x="732.5" y="72.5" font-size="12" font-weight="600" text-anchor="middle" fill="#f0f6fc">296</text>
 <text x="798.8" y="282" font-size="11" text-anchor="middle" fill="#9198a1">дек</text>
+<path d="M786.8,262.0 V261.0 Q786.8,257.0 790.8,257.0 H806.8 Q810.8,257.0 810.8,261.0 V262.0 Z" fill="#f2338f"><title>декабрь 2026: 8</title></path>
+<text x="798.8" y="251.0" font-size="12" font-weight="600" text-anchor="middle" fill="#f0f6fc">8</text>
 </svg>
