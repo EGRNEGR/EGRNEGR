@@ -1,31 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 320" width="410" height="320" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 350" width="410" height="350" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title id="t">Коммиты по проектам</title>
-<desc id="d">GaugeVisionAI: 226; FactRAG-NLI: 180; IT_Defender: 9; claude-remote-ops: 3; KD-pfur/MedIAA: 2; MEDIA-SCI: 2; backend-basics: 1; MEDIA: 1</desc>
+<desc id="d">GaugeVisionAI: 226; FactRAG-NLI: 180; GaugeVision-5.0: 9; IT_Defender: 9; claude-remote-ops: 3; KD-pfur/MedIAA: 2; MEDIA-SCI: 2; backend-basics: 1; MEDIA: 1</desc>
 <text x="0" y="22" font-size="17" font-weight="600" fill="#1f2328">Коммиты по проектам</text>
 <text x="0" y="44" font-size="13" fill="#59636e">за последние 12 месяцев</text>
-<line x1="140.2" x2="140.2" y1="68" y2="312" stroke="#d1d9e0" stroke-width="1"/>
+<line x1="140.2" x2="140.2" y1="68" y2="342" stroke="#d1d9e0" stroke-width="1"/>
 <text x="130.2" y="92.0" font-size="13" text-anchor="end" fill="#1f2328">GaugeVisionAI</text>
 <path d="M140.2,79.0 H377.1 Q381.1,79.0 381.1,83.0 V91.0 Q381.1,95.0 377.1,95.0 H140.2 Z" fill="#e8590c"><title>GaugeVisionAI: 226</title></path>
 <text x="387.1" y="92.0" font-size="12" font-weight="600" fill="#1f2328">226</text>
 <text x="130.2" y="122.0" font-size="13" text-anchor="end" fill="#1f2328">FactRAG-NLI</text>
 <path d="M140.2,109.0 H328.1 Q332.1,109.0 332.1,113.0 V121.0 Q332.1,125.0 328.1,125.0 H140.2 Z" fill="#d6127f"><title>FactRAG-NLI: 180</title></path>
 <text x="338.1" y="122.0" font-size="12" font-weight="600" fill="#1f2328">180</text>
-<text x="130.2" y="152.0" font-size="13" text-anchor="end" fill="#1f2328">IT_Defender</text>
-<path d="M140.2,139.0 H145.8 Q149.8,139.0 149.8,143.0 V151.0 Q149.8,155.0 145.8,155.0 H140.2 Z" fill="#d6127f"><title>IT_Defender: 9</title></path>
+<text x="130.2" y="152.0" font-size="13" text-anchor="end" fill="#1f2328">GaugeVision-5.0</text>
+<path d="M140.2,139.0 H145.8 Q149.8,139.0 149.8,143.0 V151.0 Q149.8,155.0 145.8,155.0 H140.2 Z" fill="#d6127f"><title>GaugeVision-5.0: 9</title></path>
 <text x="155.8" y="152.0" font-size="12" font-weight="600" fill="#1f2328">9</text>
-<text x="130.2" y="182.0" font-size="13" text-anchor="end" fill="#1f2328">claude-remote-ops</text>
-<path d="M140.2,169.0 H140.2 Q143.4,169.0 143.4,172.2 V181.8 Q143.4,185.0 140.2,185.0 H140.2 Z" fill="#d6127f"><title>claude-remote-ops: 3</title></path>
-<text x="149.4" y="182.0" font-size="12" font-weight="600" fill="#1f2328">3</text>
-<text x="130.2" y="212.0" font-size="13" text-anchor="end" fill="#1f2328">KD-pfur/MedIAA</text>
-<path d="M140.2,199.0 H140.2 Q142.3,199.0 142.3,201.1 V212.9 Q142.3,215.0 140.2,215.0 H140.2 Z" fill="#d6127f"><title>KD-pfur/MedIAA: 2</title></path>
-<text x="148.3" y="212.0" font-size="12" font-weight="600" fill="#1f2328">2</text>
-<text x="130.2" y="242.0" font-size="13" text-anchor="end" fill="#1f2328">MEDIA-SCI</text>
-<path d="M140.2,229.0 H140.2 Q142.3,229.0 142.3,231.1 V242.9 Q142.3,245.0 140.2,245.0 H140.2 Z" fill="#d6127f"><title>MEDIA-SCI: 2</title></path>
+<text x="130.2" y="182.0" font-size="13" text-anchor="end" fill="#1f2328">IT_Defender</text>
+<path d="M140.2,169.0 H145.8 Q149.8,169.0 149.8,173.0 V181.0 Q149.8,185.0 145.8,185.0 H140.2 Z" fill="#d6127f"><title>IT_Defender: 9</title></path>
+<text x="155.8" y="182.0" font-size="12" font-weight="600" fill="#1f2328">9</text>
+<text x="130.2" y="212.0" font-size="13" text-anchor="end" fill="#1f2328">claude-remote-ops</text>
+<path d="M140.2,199.0 H140.2 Q143.4,199.0 143.4,202.2 V211.8 Q143.4,215.0 140.2,215.0 H140.2 Z" fill="#d6127f"><title>claude-remote-ops: 3</title></path>
+<text x="149.4" y="212.0" font-size="12" font-weight="600" fill="#1f2328">3</text>
+<text x="130.2" y="242.0" font-size="13" text-anchor="end" fill="#1f2328">KD-pfur/MedIAA</text>
+<path d="M140.2,229.0 H140.2 Q142.3,229.0 142.3,231.1 V242.9 Q142.3,245.0 140.2,245.0 H140.2 Z" fill="#d6127f"><title>KD-pfur/MedIAA: 2</title></path>
 <text x="148.3" y="242.0" font-size="12" font-weight="600" fill="#1f2328">2</text>
-<text x="130.2" y="272.0" font-size="13" text-anchor="end" fill="#1f2328">backend-basics</text>
-<path d="M140.2,259.0 H140.2 Q142.2,259.0 142.2,261.0 V273.0 Q142.2,275.0 140.2,275.0 H140.2 Z" fill="#d6127f"><title>backend-basics: 1</title></path>
-<text x="148.2" y="272.0" font-size="12" font-weight="600" fill="#1f2328">1</text>
-<text x="130.2" y="302.0" font-size="13" text-anchor="end" fill="#1f2328">MEDIA</text>
-<path d="M140.2,289.0 H140.2 Q142.2,289.0 142.2,291.0 V303.0 Q142.2,305.0 140.2,305.0 H140.2 Z" fill="#d6127f"><title>MEDIA: 1</title></path>
+<text x="130.2" y="272.0" font-size="13" text-anchor="end" fill="#1f2328">MEDIA-SCI</text>
+<path d="M140.2,259.0 H140.2 Q142.3,259.0 142.3,261.1 V272.9 Q142.3,275.0 140.2,275.0 H140.2 Z" fill="#d6127f"><title>MEDIA-SCI: 2</title></path>
+<text x="148.3" y="272.0" font-size="12" font-weight="600" fill="#1f2328">2</text>
+<text x="130.2" y="302.0" font-size="13" text-anchor="end" fill="#1f2328">backend-basics</text>
+<path d="M140.2,289.0 H140.2 Q142.2,289.0 142.2,291.0 V303.0 Q142.2,305.0 140.2,305.0 H140.2 Z" fill="#d6127f"><title>backend-basics: 1</title></path>
 <text x="148.2" y="302.0" font-size="12" font-weight="600" fill="#1f2328">1</text>
+<text x="130.2" y="332.0" font-size="13" text-anchor="end" fill="#1f2328">MEDIA</text>
+<path d="M140.2,319.0 H140.2 Q142.2,319.0 142.2,321.0 V333.0 Q142.2,335.0 140.2,335.0 H140.2 Z" fill="#d6127f"><title>MEDIA: 1</title></path>
+<text x="148.2" y="332.0" font-size="12" font-weight="600" fill="#1f2328">1</text>
 </svg>
